@@ -51,10 +51,12 @@ This comprehensive project examines algorithmic bias in AI systems, focusing on 
 ## 🏗️ Project Structure
 
 ```
-ai_ethics_project/
+AI_SE_week7_assignment/
 ├── 📁 data/                          # COMPAS datasets
 │   ├── AIF360/                       # Dataset from AIF360 GitHub Repo
+│   │   └── compas-scores-two-years.csv
 │   ├── propublica/                   # Dataset from ProPublica Data Store
+│   │   └── compas-scores-two-years.csv
 │   └── README.md
 ├── 📁 notebooks/                     # Jupyter notebooks
 │   └── fairness_audit.ipynb          # Main analysis notebook
@@ -67,7 +69,9 @@ ai_ethics_project/
 ├── 📁 src/                           # Source code
 │   └── utils/
 │       └── helpers.py                # Utility functions
-└── 📄 README.md                       # This file
+├── 📁 venv/                          # Virtual environment (Python 3.12)
+├── 📄 README.md                      # This file
+└── 📄 .gitignore                     # Git ignore rules
 ```
 
 ## 🚀 Quick Start
@@ -188,10 +192,6 @@ pip install -r requirements.txt
 - **Notebooks**: Well-structured with markdown explanations
 - **Reproducibility**: All code should be executable and reproducible
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## 🙏 Acknowledgments
 
 ### Data Sources
@@ -211,13 +211,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Responsible AI**: Contributing to ethical AI development practices
 
 ---
-
-## 📞 Contact & Support
-
-For questions about this project:
-- Review the documentation in the `docs/` directory
-- Check the Jupyter notebook for implementation details
-- Examine the fairness audit report for analysis methodology
 
 ## 🔗 Related Resources
 
